@@ -11,7 +11,7 @@ public class Users extends BaseEntity{
     @Column(name = "id")
     private Long userId;
 
-    @Column(name = "user_name")
+    @Column(name = "user_name",unique = true)
     private String userName;
 
     @Column(name = "password")

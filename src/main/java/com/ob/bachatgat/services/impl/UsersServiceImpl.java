@@ -4,6 +4,7 @@ import com.ob.bachatgat.entitys.Users;
 import com.ob.bachatgat.repositorys.UsersRepository;
 import com.ob.bachatgat.services.UsersService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -16,6 +17,8 @@ import java.util.Optional;
 public class UsersServiceImpl implements UsersService {
 
     private final UsersRepository usersRepository;
+
+    private  BCryptPasswordEncoder bCryptPasswordEncoder;
 
     @Override
     @Transactional(readOnly = true)
@@ -32,7 +35,14 @@ public class UsersServiceImpl implements UsersService {
     @Override
     @Transactional
     public Users create(Users users) {
-        return usersRepository.save(users);
+        Users user =new Users();
+        user.setUserName(users.getUserName());
+        String encode = bCryptPasswordEncoder.encode(users.getPassword());
+        user.setPassword(encode);
+        user.setRoleId(user.getRoleId());
+
+
+        return usersRepository.save(user);
     }
 
     @Override
