@@ -21,6 +21,7 @@ import java.net.http.HttpRequest;
 public class SecurityConfig {
 
     private CustomUserDetailsService userDetailsService;
+    private
 
     @Bean
     public  PasswordEncoder passwordEncoder() {
