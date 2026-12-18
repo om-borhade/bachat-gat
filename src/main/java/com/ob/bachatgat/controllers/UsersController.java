@@ -35,10 +35,10 @@ public class UsersController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
-    @PostMapping
-    public ResponseEntity<Users> create(@RequestBody Users users) {
-        return ResponseEntity.status(HttpStatus.CREATED).body(usersService.create(users));
-    }
+//    @PostMapping("register")
+//    public ResponseEntity<Users> create(@RequestBody Users users) {
+//        return ResponseEntity.status(HttpStatus.CREATED).body(usersService.create(users));
+//    }
 
     @PutMapping("/{id}")
     public ResponseEntity<Users> update(@PathVariable Long id, @RequestBody Users users) {

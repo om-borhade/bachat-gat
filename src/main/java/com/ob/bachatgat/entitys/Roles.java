@@ -8,7 +8,7 @@ public class Roles extends BaseEntity{
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
-    private Long roleID;
+    private Long roleId;
 
     @Column(name = "role_name")
     private String roleName;
@@ -16,17 +16,17 @@ public class Roles extends BaseEntity{
     public Roles() {
     }
 
-    public Roles(Long roleID, String roleName) {
-        this.roleID = roleID;
+    public Roles(Long roleId, String roleName) {
+        this.roleId = roleId;
         this.roleName = roleName;
     }
 
-    public Long getRoleID() {
-        return roleID;
+    public Long getRoleId() {
+        return roleId;
     }
 
-    public void setRoleID(Long roleID) {
-        this.roleID = roleID;
+    public void setRoleId(Long roleId) {
+        this.roleId = roleId;
     }
 
     public String getRoleName() {

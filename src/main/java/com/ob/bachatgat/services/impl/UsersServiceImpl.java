@@ -41,7 +41,6 @@ public class UsersServiceImpl implements UsersService {
         user.setPassword(encode);
         user.setRoleId(user.getRoleId());
 
-
         return usersRepository.save(user);
     }
 

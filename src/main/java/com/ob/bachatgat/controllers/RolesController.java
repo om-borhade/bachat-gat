@@ -18,10 +18,13 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/roles")
-@RequiredArgsConstructor
 public class RolesController {
 
     private final RolesService rolesService;
+
+    public RolesController(RolesService rolesService) {
+        this.rolesService = rolesService;
+    }
 
     @GetMapping
     public ResponseEntity<List<Roles>> findAll() {
