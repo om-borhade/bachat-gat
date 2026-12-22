@@ -13,9 +13,9 @@ CREATE TABLE interest_transactions (
 
                                        pending_amount DECIMAL(15,2),
 
-                                       updated_at timestamp not null ,
-                                       deleted_at  timestamp not null ,
-                                       created_at  timestamp not null ,
+                                       updated_at timestamp  ,
+                                       deleted_at  timestamp  ,
+                                       created_at  timestamp ,
                                        is_active  CHAR(1) ,
                                        status   CHAR(1),
 

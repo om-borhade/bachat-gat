@@ -8,9 +8,9 @@ CREATE TABLE meeting_attendance (
                                     attendance_status VARCHAR(50) NOT NULL,
 
                                     remarks VARCHAR(255),
-                                    updated_at timestamp not null ,
-                                    deleted_at  timestamp not null ,
-                                    created_at  timestamp not null ,
+                                    updated_at timestamp  ,
+                                    deleted_at  timestamp  ,
+                                    created_at  timestamp ,
                                     is_active  CHAR(1) ,
                                     status   CHAR(1),
 

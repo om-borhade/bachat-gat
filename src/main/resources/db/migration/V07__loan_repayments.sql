@@ -14,9 +14,9 @@ CREATE TABLE loan_repayments (
                                  total_amount DECIMAL(15,2),
 
                                  payment_reference VARCHAR(255),
-                                 updated_at timestamp not null ,
-                                 deleted_at  timestamp not null ,
-                                 created_at  timestamp not null ,
+                                 updated_at timestamp  ,
+                                 deleted_at  timestamp  ,
+                                 created_at  timestamp ,
                                  is_active  CHAR(1) ,
                                  status   CHAR(1),
 

@@ -16,7 +16,7 @@ public class MeetingAttendance extends BaseEntity{
     private Meeting meetingsId;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "member",referencedColumnName = "id")
+    @JoinColumn(name = "member_id",referencedColumnName = "id")
     private Members member;
 
     @Column(name = "attendance_status", length = 50, nullable = false)
